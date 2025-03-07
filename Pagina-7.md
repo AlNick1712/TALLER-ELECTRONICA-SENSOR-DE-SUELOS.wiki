@@ -25,4 +25,7 @@ Imagen de la PCB con los componentes integrados:
 
 Imagen de la PCB quemada tras un trágico acontecimiento: 
 
+Debido a un pequeño error a la hora de ubicar las baterías en la PCB, esta se sobrecalento, generando que los cables se quemarán.
+
+![Imagen de WhatsApp 2025-03-07 a las 18 39 06_eee0ed63](https://github.com/user-attachments/assets/9b7b3e49-7c56-433d-af21-e65916dcc3f1)
 
