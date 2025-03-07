@@ -1,8 +1,12 @@
 **Diagrama de la caja negra:**
 
+El siguiente diagrama fue desarrollado según las instrucciones dejadas por el profesor de Taller de Ingeniería Electrónica Johnny Cubides.
+
 ![image](https://github.com/user-attachments/assets/f74b1830-66d8-42a2-aa32-f7dd55512ea7)
 
 **Diagramas de flujo general:**
+
+Este diagrama fue desarrollado según los parámetros dejados por el profesor de taller Johnny Cubides.
 
 ![image](https://github.com/user-attachments/assets/11263dc6-3b9f-4829-b317-f078bc6bbc69)
 
