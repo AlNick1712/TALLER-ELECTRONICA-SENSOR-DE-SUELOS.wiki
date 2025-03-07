@@ -1,0 +1,7 @@
+**Diagramas de flujo sobre las diferentes tareas que realiza el proyecto:** 
+
+![Imagen de WhatsApp 2025-03-07 a las 17 35 33_b775adef](https://github.com/user-attachments/assets/204367da-f5c9-4a05-b266-950605a4c674)
+
+**Codigos sobre las diferentes pruebas unitarias de sensores y actuadores/ otros códigos y plataformas usadas:** 
+
+Los códigos completos que se desarrollaron para el proyecto se encuentran almacenados en una carpeta del repositorio. 
