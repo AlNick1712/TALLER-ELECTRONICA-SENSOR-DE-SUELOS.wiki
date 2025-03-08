@@ -25,5 +25,4 @@ Degradación del suelo, Productividad agrícola, Cundinamarca, Erosión, Cambio 
 
 **Video explicativo del proyecto:**
 
-*(aqui deberia ir el video)
-
+* https://youtu.be/UNnT9s658ck
