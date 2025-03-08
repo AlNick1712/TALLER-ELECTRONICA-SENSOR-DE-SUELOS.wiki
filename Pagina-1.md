@@ -8,7 +8,7 @@
 * Bryan Camilo Hernández Gallego
 * Samuel David Rodríguez Silva
 * Luisa García Mercado
-* Camilo Cárdenas 
+* Carlos Styven Cardenas Salamanca
 
 **Descripción:**
 Este proyecto busca optimizar la productividad agrícola y prevenir la degradación del suelo en Cundinamarca mediante el uso de sensores IoT que miden parámetros clave como humedad, pH y nutrientes (NPK). La información se procesa en una aplicación móvil, que brinda recomendaciones personalizadas a los agricultores para mejorar la selección de cultivos y promover prácticas sostenibles, alineadas con los Objetivos de Desarrollo Sostenible (ODS).
