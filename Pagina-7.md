@@ -29,3 +29,4 @@ Debido a un pequeño error a la hora de ubicar las baterías en la PCB, esta se 
 
 ![Imagen de WhatsApp 2025-03-07 a las 18 39 06_eee0ed63](https://github.com/user-attachments/assets/9b7b3e49-7c56-433d-af21-e65916dcc3f1)
 
+[Video Funcionalidad](https://drive.google.com/file/d/18yAE7nzhwiSRtg8Pdznf_RVBzU3KqsJ5/view?usp=sharing)
